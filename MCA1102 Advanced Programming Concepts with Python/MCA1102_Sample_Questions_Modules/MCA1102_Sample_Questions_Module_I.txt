@@ -1,0 +1,222 @@
+Q1. Discuss the importance of indentation in Python. 
+Provide examples showing correct and incorrect indentation. 
+How does incorrect indentation affect execution? 
+
+Indentation refers to the spaces or tabs used at the starting of a statement of code.
+Instead of using curly braces {} like Java or C/C++ , Python uses indentation to group the statements in a block
+
+Importance of Indentation in Python
+Indentation defines the scope of functions, classes
+Indentation improves readability
+
+incorrect indentation can produce IndentationError
+
+Examples of Correct Indentation
+
+age = 22
+
+if age > 18:
+    print("Eligible")
+else:
+    print("Not Eligible")
+
+Examples of inCorrect Indentation
+age = 22
+
+if age > 18:
+print("Eligible")
+else:
+print("Not Eligible")
+
+Q2. Which of the following are legal Python variable names? 
+If a name is not legal, state the reason. 
+Given: Employee123, 123employee, employee_name, employee-name, pass, _pass 
+
+Employee123 is legal Python variable name
+123employee is not legal Python variable name because a variable name cannot start with a digit.
+employee_name is legal Python variable name
+employee-name is not legal Python variable name because it contains a hyphen (-), which is not allowed in identifiers
+pass is not legal Python variable name because pass is a reserved keyword
+_pass is legal
+
+Q3. State the differences among break , continue and pass with suitable examples. 
+break: terminates the loop
+
+Example: 
+for i in range(1, 6):    
+    if i < 3:         
+        break     
+
+    print(i) 
+    
+Output: 
+1 2 
+
+continue: Skips the current iteration and moves to the next iteration of the loop
+
+Example: 
+for i in range(1, 6):    
+    if i < 3:         
+        continue     
+
+    print(i) 
+    
+Output: 
+1 2 3 4 5
+
+pass: Acts as a null operation, pass acts as a placeholder when no operation is needed.
+
+Example: 
+for i in range(1, 6):    
+    if i < 3:         
+        pass     
+
+    print(i) 
+    
+Output: 
+1 2 3 4 5
+
+Q4. State the differences between == and is with suitable examples. Answer: 
+
+Both == and is are comparison operators in Python
+
+== (Equality operator)
+== compare the values of two objects Whether they are equal or not
+== (Equality operator) is overridable
+
+a = 67
+b = 67
+
+if (a==b):
+    print("a equals b")
+else:
+    print("a is not equal b")
+
+output:-
+a equals b
+
+
+is (Identity operator)
+is compare the memory references Whether they point to the same object
+is (Identity operator) is not overridable
+
+a = 67
+b = 67
+
+if (a is b):
+    print("a equals b")
+else:
+    print("a is not equal b")
+
+
+output:-
+a is not equal b
+
+Q5. How does the else block in a loop differ from an block in a conditional statement? Give examples. 
+
+In a conditional statement The else block executes when the if condition is false. 
+
+age = 17
+
+if age >= 18:
+    print("Eligible")
+else:
+    print("Not Eligible")
+
+In a loop, The else block executes When the loop finishes normally without encountering a break statement.
+
+for i in range(1, 5): 
+    print(i) 
+else: 
+    print("Loop completed") 
+    
+    Output: 
+    1 2 3 4 Loop completed 
+
+Q6. Explain with suitable examples how range() works in Python. 
+In Python, range() is a built-in function that generates sequence of integers
+
+
+Examples
+A. range(stop)
+
+range(start) Generates numbers starting from 1 to n - 1. 
+
+for i in range(6):    
+    print(i) 
+
+output
+1 
+2 
+3 
+4 
+5
+
+2. range(start, stop) Generates numbers starting from 1 to stop - 1. 
+
+for i in range(1, 6):    
+    print(i) 
+
+output
+1 
+2 
+3 
+4 
+5
+
+C. range(start, stop, step) Generates numbers starting from 1 to stop - 1, decreasing or increasing by the specified step.
+
+for i in range(1, 6, 2):    
+    print(i) 
+
+output
+1 
+3 
+5
+
+Q7. Evaluate the following expressions involving Boolean values and discuss how Python evaluates Boolean logic. 
+Given: 
+x = 10 
+y = 5 
+result1 = x > y or y < 3 
+result2 = not (x == 10 and y > 2) 
+Answer: 
+True or False = True
+not(True and True) = False
+
+Q8. Work out the output of the following code snippet with explanation. 
+Given program: 
+for num in range(6, 0, -2): 
+    if num == 3: 
+        break 
+    
+    print(num % 3)
+
+else: 
+    print("Completed") 
+
+6%3 = 0
+4 % 3 = 1
+2 % 3 = 2
+0 stop
+The loop finishes without encountering break. 6. 
+Hence, the else block prints "Completed". 
+
+output:-
+0
+1
+2
+Completed
+
+filename = "sample.txt"
+
+with open(filename, "r") as file:
+    lines = file.readlines()
+
+non_blank_lines = []
+for i in lines:
+    if i.strip(): #remove all the blank lines
+        non_blank_lines.append(i)
+
+with open(filename, "w") as file:
+    file.writelines(non_blank_lines)
