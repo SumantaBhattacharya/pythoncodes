@@ -1,0 +1,290 @@
+
+1
+
+Automatic Zoom
+PAPER NAME: ADVANCED PROGRAMMING CONCEPTS WITH PYTHON PAPER CODE: MCA1102 
+ 
+Module 2 
+1. Compare (similarities) and contrast (differences) lists with string. 
+
+Similarities between lists and string. 
+both lists and strings are sequential data types in Python.
+both lists and strings support indexing
+both lists and strings support slicing
+
+differences between lists and string. 
+lists                                           string
+Lists are mutable.                              Strings are immutable.
+Lists can contain different types of data.      Strings can only contain suquence of characters
+Lists are created using square brackets [].     Strings are created using single or double quotes "" or or triple quotes
+Example l1 = ["SIX SEVEN", 68, 6.9]             s1 = "PYTHON"
+
+2. Differentiate between aliasing and cloning of lists with relevant examples.
+
+aliasing of lists: when two or more variables refer to the same list
+
+l1 = ["SIX SEVEN", 68, 6.9]
+l2 = l1
+
+l2.append(69)
+
+print(l1)
+
+["SIX SEVEN", 68, 6.9, 69]
+
+No new list is created.
+
+cloning of lists
+
+Cloning means creating a copy of a list.
+
+l1 = ["SIX SEVEN", 68, 6.9]
+
+l2 = l1.copy()
+
+l2.append(69)
+
+print(l2)
+
+["SIX SEVEN", 68, 6.9, 69]
+
+A separate list is created.
+
+3. What is deep copy of a list? How is it different from shallow copy?
+
+A shallow copy copies outer list, but the elements inside it are not recursively copied.
+Deep Copy Copies new list and elements inside it are recursively copied
+
+What happens when a list having a nested list undergoes shallow copy? 
+
+When a list containing a nested list undergoes a shallow copy, only the outer list is copied.
+
+4. Analyse the statement “Tuples are immutable”.  What  advantages  do  tuples  have  over 
+lists? Explain tuple packing and unpacking in Python with relevant example(s). 
+
+Once the tuple is created, changes cannot be made to a tuple
+
+tuples advantages over lists
+tuple is faster than list
+tuple is more memory efficient
+tuples provides more security
+tuples can be used as dictionary keys
+
+tuple packing
+t1 = (67, 68, 69)
+
+(67, 68, 69)
+
+tuple unpacking
+
+a, b, c = (67, 68, 69)
+
+a = 67
+b = 68
+c = 69
+
+5. Can a dictionary have a list as a key or a value? Can it have any tuple as a key? 
+
+No, A dictionary cannot have a list as a dictionary key because lists are mutable
+Yes, A dictionary can have a list as a dictionary value because because dictionary values can be mutable or immutable.
+
+Yes, A tuple can be used as a dictionary key because tuples are immutable
+
+6. Explain how the ‘split’ and ‘join’ methods work in Python strings.    
+
+The split() method is used to divide a string into a list of substrings based on separator.
+
+s1 = "Hello world"
+
+splittedTest = s1.split()
+
+print(splittedTest)
+
+["Hello", "world"]
+
+join() methods joins the splitted strings into a single string
+
+result = " ".join(splittedTest)
+
+print(result)
+
+"Hello world"
+
+7. Explain with example(s) the difference between ‘find’ and ‘index’ methods of Python 
+strings. 
+
+Both ‘find’ and ‘index’ methods return the lowest index of a substring.
+
+find() returns -1 if substring is not found.
+index() raises an error if substring is not found.
+
+8. Explain with example(s) the difference between ‘append’ and ‘extend’ method of a list. 
+
+The append() method is used to add a single element to the end of the list.
+
+l1 = ["SIX SEVEN", 68, 6.9]
+
+l1.append([67, 69])
+
+print(l1)
+
+["SIX SEVEN", 68, 6.9, [67, 69]]
+
+.extend() is used Iterates over an iterable and add each element to the end of the list.
+
+l1 = ["SIX SEVEN", 68, 6.9]
+
+l2.extend([67, 69])
+
+print(l1)
+
+["SIX SEVEN", 68, 6.9, 67, 69]
+
+9. Explain the difference between list.sort() and sorted(list) with example(s).
+
+list.sort(): sort the original list
+.sort() works on only lists
+
+l1 = [69, 68, 67]
+
+l1.sort();
+
+print(l1)
+
+[67, 68, 69]
+
+sorted(list): Crates and returns a new sorted list
+sorted works on any iterable
+
+l1 = [69, 68, 67]
+
+sorted_l1 = sorted(l1)
+
+print(l1)
+print(sorted_l1)
+
+[69, 68, 67]
+[67, 68, 69]
+
+10.  Explain with a suitable example the use of lambda expression. 
+
+A lambda is a anonymous function defined in a single line using the lambda keyword.
+
+l1 = [(69, "Sumanta Bhattacharya"), (68, "Suman Bhattacharya"), (67, "Anisha Bhattacharya")]
+
+l2 = sorted(l1, key = lambda x: x[0])
+
+[(67, "Anisha Bhattacharya"), (68, "Suman Bhattacharya"), (69, "Sumanta Bhattacharya")]
+
+or
+
+l1 = ["sumanta", "anil", "anita"]
+
+l2 = sorted(words, key=lambda x: len(x))
+
+print(L2)  
+
+11.  What is a comprehension in Python? Give relevant examples for list, dictionary and set 
+comprehensions. 
+
+A comprehension is a consise way to create a new collection from an iterable in a single line
+
+list comprehension
+
+nums = [5, 2]
+
+squares = [x * x for x in nums]
+
+print(squares)
+
+[25, 4]
+
+dictionary comprehension
+
+cube = {x: x ** 3 for x in nums}
+
+print(cube)
+
+{5: 125, 2: 8}
+
+set comprehension
+
+uni_square = {x**2 for x in [5, 5, 3]}
+
+print(uni_square)
+
+[125, 9]
+
+automatically removes duplicates
+
+12.  Differentiate  among  positional  only,  positional/keyword  and  keyword  only  function 
+parameters. 
+
+A. Positional-only Parameters
+
+Positional-only parameters must be passed according to their position in the function call.
+
+def student(name, age, /):
+    print(name, age)
+
+student("Sumanta", 22) 
+
+B. Positional or Keyword Parameters
+
+In Positional or Keyword Parameters - parameters can be passed by their position or by using name in the function call.
+
+def student(name, age):
+    print(name, age)
+
+student(name = "Sumanta", age = 22)
+
+C. Keyword Parameters
+
+In Keyword Parameters - parameters can only be passed by using name in the function call.
+
+def student(name, age):
+    print(name, age)
+
+student(name = "Sumanta", age = 22)
+
+13.  Explain  with  example(s)  unpacking  of  argument  list  in  a  function  call  and  packing  of 
+arguments in a function definition. 
+
+Argument unpacking means passing elements to a list as individual arguments then to a function
+
+Python uses the * operator for argument unpacking.
+
+def add(a, b, c):
+    return a + b + c
+
+l1 = [67, 68, 69]
+
+addition = add(*l1)
+
+print(addition)
+
+Using ** before a dictionary in a call used to unpacks key-value pairs as keyword arguments.
+Student
+
+def student(name, age):
+    print(name, age)
+
+dicts = {
+    "name": "Sumanta",
+    "age": 22
+}
+
+student(**dicts)
+
+Packing of Arguments
+Packing means collecting multiple arguments into a single tuple using * or in a single dictionary using **
+
+def student(*sts):
+    print(sts)
+
+student("Sumanta", 22)
+
+def student(**sts):
+    print(sts)
+
+student(name="Sumanta", age=22)
