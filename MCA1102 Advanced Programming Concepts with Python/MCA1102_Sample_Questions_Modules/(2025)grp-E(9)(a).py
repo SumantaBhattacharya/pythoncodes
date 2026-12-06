@@ -1,4 +1,4 @@
-# Question 9(b)
+# Question 9(b) - 2024 mca hitk sem-1
 # Question Statement
 
 # Develop a Python script that reads a file and removes all blank lines from it. The modified content should be written back to the same file.
