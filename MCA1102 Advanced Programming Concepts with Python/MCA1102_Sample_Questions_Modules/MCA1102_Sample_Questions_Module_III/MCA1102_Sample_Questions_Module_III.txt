@@ -1,0 +1,195 @@
+PAPER NAME: ADVANCED PROGRAMMING CONCEPTS WITH PYTHON PAPER CODE: MCA1102 
+ 
+Module 3 
+ 1. Differentiate between class variable and instance variable with suitable example(s). 
+
+    class variables                                                       Instance variables 
+    Belong to the class                                                   Belong to the object 
+    Have only one copy                                                    Have multiple copies 
+    Can be accessed by the class name                                     Can be accessed by the object reference 
+    Do not require an object to be created                                Require an object to be created 
+    Class Variables: Initialized only once when the class is created.     Instance Variables: Initialized each time a new object is created. 
+    Class variables are shared among all instances (objects) of a class.  Instance variables are unique to each instance of a class. 
+
+ 2.  Differentiate  between  class  method,  instance  method  and  static  method  with  suitable example(s).  
+
+     Instance method	                                    Class method	                        Static method
+     Instance Method                                      Class Method                           Static Method cannot access instance or class variables
+     can access both                                      can only access                
+     instance and class                                   class variables
+     variables
+
+     None                                                 decorated with @classmethod             decorated with @staticmethod
+
+     First argument	self                                  First argument	cls                       None  
+
+     Ex
+     def instance_method(self):                         def class_method(cls):                         def static_method():   
+       print("Instance method")                           print("Class method")                          print("Static method")    
+
+ 3. Explain with a relevant example how multiple inheritance works in Python.
+    Multiple inheritance allows a subclass to inherit from two or more parent classes
+
+    class Father:
+      def hardworking(self):
+        print("Father is hardworking")
+
+    class Mother:
+      def caring(self):
+        print("Mother is caring")
+
+    class Child(Father, Mother):
+      pass
+
+  Child inherits from both Father and Mother.
+
+ 4.  Explain with a relevant example how multilevel inheritance works in Python.  
+
+  A child class becomes a parent for another child class.
+ 
+  class A: 
+    def hardworking(self):
+      print("Grandparents are hardworking")
+  class B(A): 
+    def caring(self):
+        print("Parents are caring")
+  class C(B):
+    def family_traits(self): 
+      print("Child is hardworking and caring like Grandparents and parents")
+
+ 5. Differentiate among local, non-local, global and built-in scopes in Python. 
+
+ Local: names defined inside a function.
+ Non Local: name defined in enclosing function
+ Global: names defined outside of functions
+ Built-in: Predefined names in Python's
+
+ 6.  What is a namespace? How are most namespaces implemented in Python? 
+
+ A namespace is a mapping from names to objects.
+
+ it ensures all names in a program are unique
+
+ Implementation: Most namespaces in Python are implemented as dictionaries
+
+ 7.  Why is super() used in object oriented programming with Python?  
+
+  The super() function is used to access methods and constructors of the parent class.
+
+    class Parent:
+      def show(self):
+        print("Parent Class")
+    class Child(Parent):
+      def show(self):
+        super().show()
+    
+    super gives access of parent class to subclasses
+
+ 8.  Explain with example(s) how Python suggest and control the visibility and accessibility of class members.
+
+  Python provides three levels of visibility.
+
+  Public Members
+  Accessible from anywhere.
+
+  Protected Members
+  Accessible within the class and subclasses
+
+  Private Members
+  Private members are not accessible outside of the class.
+  Prevents accessing from outside of the class
+  Private members prevent direct access outside of the class.
+
+  class Student:
+    def __init__(self, name, age, address):
+        self.name = name # public
+        self._age = age # protected 
+        self.__address = address # private
+
+    def get_name(self):
+        return self.name
+    
+    def get_age(self):
+        return self._age
+
+    # get_address is a public method, getter method 
+    def get_address(self):
+        return self.__address
+
+    student = Student("Sumanta", 22, "Kolkata")
+    print(s.get_name()) 
+    print(s.get_age())      
+    print(s.get_address())
+
+ 9.  How can you handle multiple exceptions using a single ‘except’ block? Provide an example.
+
+ Multiple exceptions can be handled by grouping exceptions in a tuple. 
+
+  class exception_checker:
+    def safe_divide():
+      try:
+        a = int(input("Number: "))
+        b = int(input("Number: "))
+
+        print(a / b)
+
+      except (ValueError, ZeroDivisionError) as err:
+        print(err)
+
+ 10. Illustrate with an example user defined exception in Python. 
+
+  class AgeError(Exception):
+
+    def __init__(self, age):
+        self.age = age
+
+    def age_checker:
+      if age < 18:
+        raise AgeError("Not Eligible")
+      return age
+    
+try:
+    print(age_checker(17))
+except AgeError as err:
+    print(err)
+
+ 11. What are modules and packages in Python? How do you import and use a module in a Python script? 
+
+ Module: A single python (.py) file containing 
+ functions, 
+ classes, 
+ variables, 
+ and statements 
+ that can be imported and reused in other files.
+
+ # plus.py
+  def sum(a, b):
+    return a + b
+
+ # calc.py
+ import plus
+ print(plus.sum(6, 7))
+
+ A package is a collection of multiple modules and a package includes __init__.py file
+
+ cals/
+    plus.py
+    minus.py
+
+ 12. When are module-level code executed? 
+
+ How do we execute a function in a module, 
+ only when the module is executed as a script, 
+ but not when it is being imported?
+
+ Module-level code executes, when the module is loaded. 
+
+ To execute a function only when the module is run as a script (not when it is being imported?), we use the 
+ __name__ variable: 
+
+ Every module has a built-in __name__ attribute:
+ When a .py file is executed directly as the main program, Python sets __name__ = "__main__".
+ When that file is imported by another module, Python sets __name__ to that module's name
+
+
+
