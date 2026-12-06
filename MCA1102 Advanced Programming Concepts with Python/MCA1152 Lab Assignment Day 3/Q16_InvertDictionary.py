@@ -5,6 +5,7 @@
 # Dictionary keys must be unique.
 # Dictionary values do not have to be unique
 def swap_dictionary(d):
+    # If there are duplicate values in the original dictionary, the corresponding keys of the original dictionary should be grouped in a list in the newly created dictionary. 
     inverted_dict = {}
     for key, value in d.items():
         if value in inverted_dict:
@@ -46,3 +47,8 @@ print(swap_dictionary(intro))
 #     68.8: ['Sudip'],
 #     75.9: ['Anita']
 # }
+
+# 2025 4.c HITK sem-1 (c)   Write a Python function ‘invertDict’ that takes a dictionary and returns a new 
+# dictionary with keys and values swapped. If there are duplicate values in the 
+# original dictionary, the function should group them in a list.           [(CO2)(Apply/IOCQ)] 
+# 4 + 4 + 4 = 12
