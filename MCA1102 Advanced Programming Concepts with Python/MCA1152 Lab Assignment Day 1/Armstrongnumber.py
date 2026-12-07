@@ -13,9 +13,10 @@ else:
     # to get the exponent we have to first count the number of digits
     num = user_input
     count = 0
+
     while num > 0:  # loop until the user_input becomes 0 its a condition
             count = count + 1
-            num //= 10 # Remove the last digit
+            num //= 10 # Remove the last digit n = n // 10
 
     nums = user_input
 
@@ -30,3 +31,10 @@ else:
         print(f"{user_input} is an Armstrong number.")
     else:
         print(f"{user_input} is not an Armstrong number.")
+
+# 2024 GROUP – B Question 3(c)
+# Question Statement
+
+# Write a Python script that accepts an integer from a user and checks whether that number is an Armstrong number or not.
+
+# [An n-digit Armstrong number is an integer such that the sum of its digits each raised to the power n is equal to the number itself.]
