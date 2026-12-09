@@ -71,11 +71,14 @@ tuples provides more security
 tuples can be used as dictionary keys
 
 tuple packing
+Tuple packing is collecting multiple values into a single tuple
+
 t1 = (67, 68, 69)
 
 (67, 68, 69)
 
 tuple unpacking
+Extracting individual values from collection of tuple. 
 
 a, b, c = (67, 68, 69)
 
@@ -191,6 +194,9 @@ A comprehension is a consise way to create a new collection from an iterable in 
 
 list comprehension
 
+Syntax:
+new_list = [expression for item in iterable if condition]
+
 nums = [5, 2]
 
 squares = [x * x for x in nums]
@@ -242,7 +248,7 @@ C. Keyword Parameters
 
 In Keyword Parameters - parameters can only be passed by using name in the function call.
 
-def student(name, age):
+def student(*, name, age):
     print(name, age)
 
 student(name = "Sumanta", age = 22)

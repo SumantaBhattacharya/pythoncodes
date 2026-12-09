@@ -126,7 +126,7 @@ Module 3
  Multiple exceptions can be handled by grouping exceptions in a tuple. 
 
   class exception_checker:
-    def safe_divide():
+    def safe_divide(self):
       try:
         a = int(input("Number: "))
         b = int(input("Number: "))
