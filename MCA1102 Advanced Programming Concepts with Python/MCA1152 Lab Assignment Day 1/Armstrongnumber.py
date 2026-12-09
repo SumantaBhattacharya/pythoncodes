@@ -32,7 +32,7 @@ else:
     else:
         print(f"{user_input} is not an Armstrong number.")
 
-# 2024 GROUP – B Question 3(c)
+# 2024 MCA HITK SEM-1 GROUP – B Question 3(c)
 # Question Statement
 
 # Write a Python script that accepts an integer from a user and checks whether that number is an Armstrong number or not.
