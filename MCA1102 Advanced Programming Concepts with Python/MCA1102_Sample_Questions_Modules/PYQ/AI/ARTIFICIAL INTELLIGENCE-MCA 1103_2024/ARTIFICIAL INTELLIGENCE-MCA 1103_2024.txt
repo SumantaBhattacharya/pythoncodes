@@ -482,7 +482,7 @@ Reduces unnecessary actions, time, and cost.
 If a plan fails or the environment changes, it can adapt to make new changes
 
 4. Decomposes Complex Problems:
- It breaks down complex problems into sub-tasks.
+ It breaks down complex problems into smaller sub-problems.
 
 a Planning Agent a extension of a Goal-Based Agent
 use same diagram
@@ -539,7 +539,7 @@ then empty it by diagram LIFO
         
 (a) Explain Bayesian Belief Network with proper diagram.    
 
-Bastian network is a probabilistic Graphical model that represent a set of variables and their conditional dependencies via directed acyclic graph.
+Bayesian network is a probabilistic Graphical model that represent a set of variables and their conditional dependencies via directed acyclic graph.
 
  Bayesian Belief Network Components
  Nodes
