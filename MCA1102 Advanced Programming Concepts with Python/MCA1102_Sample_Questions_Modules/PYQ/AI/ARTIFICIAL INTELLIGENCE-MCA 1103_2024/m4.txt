@@ -1,0 +1,44 @@
+Q1. Roulette Wheel Selection – Calculate the probability of selection for 
+each individual. 
+Answer: 
+Roulette Wheel Selection is a selection technique in Genetic Algorithms in which individuals with 
+higher fitness values are selected for reproduction.
+
+https://image1.slideserve.com/2389266/roulette-wheel-selection-l.jpg
+
+Given: 
+Individual Fitness
+1          𝑥1 
+2          𝑥2
+
+n          𝑥n
+
+Total Fitness(f) = 𝑥1+𝑥2+...𝑥n
+
+Therefore, selection probabilities are: 
+
+P(i)=Fitness of individual i / Total Fitness
+
+p(1) = x1/f
+p(2) = x2/f
+
+Ex-
+Individual Fitness
+1          10
+2          20
+3          30
+
+f = 10 + 20 + 30 = 60
+
+10/60 = 16.67%
+20/60 = 33.33%
+30/60 = 50%
+
+Thus, individual 3 has the highest probability of being selected.
+
+Q2. Rank-Based Selection – Calculate selection probabilities. 
+Answer:
+
+Rank-Based Selection is a genetic algorithm selection method in which individuals are selected 
+according to their fitness ranking rather than their actual fitness values.
+
