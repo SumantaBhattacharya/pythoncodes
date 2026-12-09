@@ -1,0 +1,588 @@
+
+MCA/1ST SEM/MCA1103/2024 
+ 
+ARTIFICIAL INTELLIGENCE   
+(MCA1103)  
+Time Allotted : 2½ hrs           Full Marks : 60  
+Figures out of the right margin indicate full marks.  
+Candidates are required to answer Group A and 
+any 4 (four) from Group B to E, taking one from each group.  
+Candidates are required to give answer in their own words as far as practicable.  
+
+Group – A  
+1.  Answer any twelve:        12 × 1 = 12  
+Choose the correct alternative for the following  
+(i) In 8-Puzzle problem without heuristic the time complexity is 
+(a) O(3^20)  (b) O(10^13)   (c) O(10^24)    (d) O(13^10)  
+
+(a) O(3^20)
+
+(ii) A* algorithm is based on 
+(a) Breadth-First-Search   (b) Depth-First –Search 
+(c) Best-First-Search    (d) Hill climbing  
+
+A* algorithm is based on (c) Best-First-Search
+
+(iii) General  algorithm  applied  on  game  tree  for  making  decision  of  win/lose  is 
+defined by 
+(a) DFS/BFS Search Algorithms  (b) Heuristic Search Algorithms 
+(c) Greedy Search Algorithms    (d) MIN/MAX Algorithms  
+
+General  algorithm  applied  on  game  tree  for  making  decision  of  win/lose  is 
+defined by (d) MIN/MAX Algorithms
+
+(iv)        Consider a problem of preparing a schedule for a class of student. What type of 
+problem is this? 
+(a) Search Problem    (b) Backtrack Problem 
+(c) CSP      (d) Planning Problem.  
+
+(c) CSP (Constraint Satisfaction Problem)
+
+(v) Which is also called single inference rule? 
+(a) Reference     (b) Resolution 
+(c) Reform      (d) None of the mentioned.  
+
+(b) Resolution is also called single inference rule
+
+(vi)  What are the main components of the expert systems? 
+(a) Inference Engine    (b) Knowledge Base 
+(c) Inference Engine & Knowledge Base (d) None of the mentioned.
+
+(c) Inference Engine & Knowledge Base
+
+(vii) Which algorithm will work backward from the goal to solve a problem? 
+(a) Forward chaining    (b) Backward chaining 
+(c) Hill-Climb algorithm    (d) None of the above  
+ 
+(b) Backward chaining
+ 
+2 
+ 
+(viii) What are the two basic types of inferences? 
+(a) Reduction to propositional logic, Manipulate rules directly 
+(b) Reduction to propositional logic, Apply modus ponens 
+(c) Apply modus ponens, Manipulate rules directly 
+(d) Convert every rule to Horn Clause, Reduction to propositional logic.  
+
+Correct Answer: (a) Reduction to propositional logic, Manipulate rules directly
+
+(ix) What  is  the  consequence  between  a  node  and  its  predecessors  while  creating 
+Bayesian network? 
+(a) Functionally dependent 
+(b) Dependant 
+(c) Conditionally independent 
+(d) Both Conditionally dependant & Dependant.  
+
+(c) Conditionally independent 
+
+(x) The process by which the brain orders actions needed to complete a specific task 
+is referred as 
+(a) Planning problem 
+(b) Partial order planning 
+(c) Total order planning 
+(d) Both Planning problem & Partial order planning.
+
+(a) Planning problem 
+
+Fill in the blanks with the correct word  
+(xi) Artificial Intelligence has evolved extremely in all the fields except for _common-sense_.  
+
+(xii) The performance of an agent can be improved by _learning_.  
+
+(xiii) An agent is composed of _Sensors and Actuators_.  
+
+(xiv) A _Resolution_ is used to demonstrate, on a purely syntactic basis, that one formula is 
+a logical consequence of another formula.
+
+(xv) Face Recognition system is based on _Pattern Recognition_ type of approach. 
+ 
+Group - B 
+  
+2. (a)  Draw the state space search tree (partial) of any of the following problems: 
+  (i) Wolf-Goat-Cabbage (ii) Missionaries and Cannibals (iii) Tic-Tac-Toe.    [(CO2)(Apply/IOCQ)] 
+
+ (b)     Prove  that  given  the  consistency  satisfied  A*  algorithm  the  cost  f(n)  is  non-
+decreasing along any path.                    [(CO2)(Understand/LOCQ)] 
+
+f(n)=g(n)+h(n)
+f(n') = g(n') + h(n')
+
+g(n') = g(n) + c(n, n')
+f(n′) = g(n) + c(n,n′) + h(n′)
+
+h(n) <= c(n,n′) + h(n′)
+f(n') = g(n) + h(n)
+f(n') = f(n)
+
+ (c)   Explain the working principle of a Learning Agent with suitable diagram. [(CO1)(Remember/LOCQ)] 
+5 + 3 + 4 = 12  
+
+A Learning Agent is an agent that improves its performance over time by learning from its environment and experiences.
+
+https://www.simform.com/wp-content/uploads/2023/07/Learning-Agent.png
+
+learning agent components:
+
+Sensors:  
+Sensors are devices/components through which an agent 
+perceives its environment. 
+ 
+ii. Actuators ("Activators") 
+ 
+Actuators are components that carry out the agent's actions 
+on the environment. 
+ 
+iii. Critic: 
+The critic assesses and gives feedback on the agent's 
+performance  
+iv. Learning Element: 
+Learning agent interacts with its environment, acquire 
+knowledge from these interactions 
+ 
+v. Performance Element: The performance element requires the 
+learning element and critic feedback to manage the agent's 
+actions on environment. 
+
+vi. Problem Generator: The problem generator generates problems 
+for the agent to solve.
+
+
+3.   (a)  Explain  the  term  heuristic  with  example  based  on  
+(i)  Euclidian  Distance  
+(ii) Manhattan Distance 
+(iii) Number of misplaced tiles.    [(CO2) (Remember/LOCQ)] 
+
+Euclidian  Distance - Straight-line distance between two points
+Formula: h(n) = √[(x₁ − x₂)² + (y₁ − y₂)²]
+Example
+h = √[(4 − 1)² + (5 − 1)²] = √(9 + 16) = √25 = 5
+
+Manhattan distance
+Meaning: the sum of the horizontal and vertical distances
+ℎ2(𝑛)≥ℎ1(𝑛) 
+Manhattan distance is a more 
+informed heuristic 
+Manhattan Distance expands less 
+nodes 
+Example
+Formula: h(n) = |x₁ − x₂| + |y₁ − y₂|
+h = |4 − 1| + |5 − 1| = 3 + 4 = 7
+
+(iii) Number of misplaced tiles
+Meaning: the number of tiles that are not in their goal position excluding the blank 
+space
+ℎ1(𝑛)≤ℎ2(𝑛)
+Misplaced Tiles is less informed heuristic 
+Misplaced Tiles expands more nodes
+
+  Current      Goal
+  1 2 3        1 2 3
+  _ 4 6        4 5 6
+  7 5 8        7 8 _
+
+  Number of misplaced tiles = 4, 5 and 8 are misplaced, so h = 3.
+
+ (b)     Explain the basic features of Goal Based agent with relevant diagram   [(CO1)(Recognizing) /(LOCQ)] 
+(2 + 2 + 2) + 6 = 12 
+ 
+ Goal: The agent is provided with a specific goal (a desirable 
+situation) and it evaluates every possible action based on 
+whether that will bring the agent close to its desirable state 
+ 
+ii. Searching and planning: Use search algorithms to find the best 
+paths and planning to select the best sequence of actions. 
+ 
+ 
+iii. Expansion of a Model-Based Reflex Agent: Goal Based agent is 
+build based on a model-based reflex agent explicitly adding 
+goals and planning.  
+ 
+iv. Planning & Search: Determines a sequence of actions to move 
+from the current state to a goal state"   
+ 
+v. Goal Evaluation: It asks "What will happen if I do action A? will 
+that make the agent closer to the goal?" 
+
+ https://www.simform.com/wp-content/uploads/2023/07/Goal-based-Agent.png
+
+Group - C 
+ 
+4.   (a)  Let p be the statement "The sun is shining" and q be the statement "It's a clear 
+day." Suppose the truth values for p and q are as follows: p = 1 (True) q = 0 (False) 
+  Given the logical expression: (p ∧ ¬q) ∨ (¬p ∧ q), evaluate the truth value of the 
+expression based on the truth values of p and q provided above. [(CO3)(Analyze/IOCQ)] 
+
+Step	Sub-expression	Value
+1	p	1
+2	q	0
+3	¬q	1
+4	¬p	0
+5	p ∧ ¬q = 1 ∧ 1	1
+6	¬p ∧ q = 0 ∧ 0	0
+7	(p ∧ ¬q) ∨ (¬p ∧ q) = 1 ∨ 0	1
+
+ (b)     Verify the following theorem by Wang’s algorithm. 
+  p→ (q→ r) ⇔ (p ∧ q) → r         [(CO3)(Understand/LOCQ)] 
+
+ Wang’s algorithm, A → B ≡ ¬A ∨ B
+
+ p → (q → r)
+
+ (q → r)
+ (¬q ∨ r)
+
+ p → (¬q ∨ r)
+
+ ¬p ∨ (¬q ∨ r)
+
+ ¬p ∨ ¬q ∨ r
+
+ ii. (p ∧ q) → r
+
+ = ¬(p ∧ q) ∨ r
+ = (¬p ∨ ¬q) ∨ r [Using DeMorgan's Law]
+ = ¬p ∨ ¬q ∨ r
+
+ ¬p ∨ ¬q ∨ r = ¬p ∨ ¬q ∨ r
+
+ verified the following theorem by Wang's Algorithm.
+
+ (c) Let's consider the following premises: 
+   1. P→(Q∧R) 
+   2. Q→S 
+   3.  R→T 
+  Based on these premises, determine whether the following conclusion is valid:   
+   P→ (S∧T) 
+  Using the inference rules of propositional logic, show whether the conclusion can 
+be validly inferred from the given premises. Assign a value of 1 for "valid 
+inference" and 0 for "invalid inference."              [(CO3)(Apply/IOCQ)] 
+  4 + 4 + 4 = 12
+
+ sol,
+
+ 1. P → (Q ∧ R)
+ 2. Q → S
+ 3. R → T 
+
+ Use Premise (1)
+ 1. P → (Q ∧ R)
+
+ Assume P is True
+ By Modus Ponens, (Q ∧ R) is true
+ Therefore,
+ Q is true
+ R is true
+
+ Use Premise (2)
+ 2. Q → S
+ 
+ Since Q is true
+ by Modus Ponens
+ S is true
+
+ Use Premise (3)
+ 3. R → T 
+
+ Since R is true,
+ by Modus Ponens
+ T is true
+
+ P→ (S∧T) 
+
+ S is true
+ T is true
+
+ (S∧T) - true
+
+ the conditional P → (S ∧ T) is valid inference.
+
+ Assigned Value: 1
+
+5. (a)  We have a pile of 5 stones and Alice and Bob are playing. Alice plays the first and 
+Bob plays the second in an alternate fashion such that Alice removes odd number 
+of  stones  and  Bob  removes  even  number  of  stones.  Whoever  makes  the  pile 
+empty will win. Construct the Game-Tree for the above.        [(CO2,4)(Apply/IOCQ)]
+
+sol, 
+
+Initial pile = 5 stones
+
+Alice starts first (MAX player)
+Alice can remove odd number of stones
+1, 3, 5
+
+Bob can remove even number of stones:
+2, 4
+
+i. Alice removes 5 stones (5 -> 0): Pile becomes empty immediately -> Alice wins (+1).
+
+ii. Alice removes 3 stones remaining 2 
+ii.i On Bob's turn with 2 stones left, Bob removes 2 stones (2 -> 0) -> Bob wins (-1).
+
+iii. Alice removes 1 stone (5 -> 4), 
+iii.i On Bob's turn with 4 stones left, Bob removes 4 stones (4 -> 0) -> Bob wins (-1).
+iii.ii. On Bob's turn with 4 stones left, Bob removes 2 stones (4 -> 2) 
+iii.ii.i on alice turn, alice removes 1 stone (2 -> 1)
+iii.ii.ii. Bob's turn [if a player has no legal move on their turn, that player loses]
+iii.ii.iii. alice wins (+1)
+
+(b)     Apply backtracking in the context of 4 Queens Problem.        [(CO2,4)(Apply/IOCQ)] 
+6 + 6 = 12 
+
+Consider a 4 queens and 4 × 4 chess board
+on which we have to place 4 queens in such a way that no two queens attack each other 
+they can attack eachother being in the same row, or in the same column or in the same diagonal
+
+Backtracking
+
+Place queen1 in the first row of any column. 
+Move to the next row and try to place a 2nd queen in the safe position in the second row of any column then
+Move to the next row and try to place a 3rd queen in the safe position in the 3rd row of any column then
+finally Move to the next row and try to place a 4th queen in the safe position in the 4th row of any column
+
+If you can't place the queen in safe position, go back to previous row and change position and try again
+
+Eventually solution is obtained (2, 4, 1, 3) 
+Place 
+Queen One at (1, 2)
+Queen 2 at (2, 4)
+Queen 3 at (3,1) and 
+Queen 4 at (4, 3). 
+ 
+Group - D 
+ 
+6.   (a)  Convert each of the statements in FOL notation. 
+  “Someone is liked by everyone”. 
+  “Some boys in the class are taller than all the girls”. 
+  “Nobody likes everyone”. 
+  “Some prime number is even number”.              [(CO3)(Apply/IOCQ)] 
+ 
+ (b)     Explain the terms forward chaining and backward chaining in Rule based system 
+with relevant example.          [(CO3)(Understand/LOCQ)] 
+6 + 6 = 12 
+
+Forward Chaining
+Forward Chaining is a data-driven inference technique
+Starts with known facts in the knowledge base and repeatedly applies inference rules to derive new facts until the goal is reached.
+
+Example:
+
+Facts: "It is raining."
+
+Rule: "If it is raining, then the ground is wet."
+
+Conclusion: "The ground is wet."
+
+Backward Chaining
+Definition
+
+Backward Chaining is a goal-driven inference technique that starts from the goal and works backwards through IF–THEN
+ 
+ Example:
+
+Goal: "Is the ground wet?"
+
+Rule: "If it is raining, then the ground is wet."
+
+Sub-goal: "Is it raining?"
+
+7.   (a)  Consider the following five statements: 
+(i) John likes all kind of food. 
+(ii) Apple and vegetables are food. 
+(iii) Anything anyone eats and not killed is food. 
+(iv) Anil eats peanuts and still alive. 
+(v) Harry eats everything that Anil eats. 
+  Now prove by resolution that: “John likes peanuts”.              [(CO3)(Apply/IOCQ)] 
+
+(i) John likes all kind of food. 
+  ∀x(Food(x)→Likes(John,x))
+
+ (b)     Statement (ii)
+ "Apple and vegetables are food"
+ Food(Apple)
+ Food(Vegetable)
+
+7.b. You are given two jugs having capacity of 8 gallon and 6 gallon. Neither has any 
+measuring marker on it. You may fill the jugs with water. How can you get exactly 
+4 gallons of water into the 8- gallon jug? Write down the production rule and solve 
+by forward chaining strategy. 
+ 
+ State Representation
+ (8-gallon jug, 6-gallon jug)
+ Initial State:
+ (0,0)
+
+Production Rules
+
+Rule 1
+
+Fill 8-gallon jug
+(a,b) → (8,b)
+
+Rule 2
+
+Fill 6-gallon jug
+(a,b) → (a,6)
+
+Rule 3
+
+Empty 8-gallon jug
+(a,b) → (0,b)
+
+Rule 4
+Empty 6-gallon jug
+(a,b) → (a,0)
+
+Rule 5
+Pour 8-gallon jug into 6-gallon jug until the 6-gallon jug is full
+
+Rule 6
+Pour 6-gallon jug into 8-gallon jug
+
+Forward Chaining Solution
+
+Initial State
+(0,0)
+
+Fill 8-gallon jug
+(8,0)
+
+Pour into 6-gallon jug until its full
+(2,6)
+
+Empty 6-gallon jug
+(2,0)
+
+Pour remaining 2 gallons into 6-gallon jug
+(0,2)
+
+Fill 8-gallon jug again
+(8,2)
+
+Pour into 6-gallon jug until its full
+(4,6)
+
+Jug A contains = 4 gallons
+Jug B contains = 6 gallons
+
+therefore: (A, B) = (4, 6)
+
+8. (a) Explain the utility of ‘Planning Agent’ with suitable diagram. [(CO5)(Understand/LOCQ)]
+A Planning Agent is an AI agent that determines a sequence of actions before execution in order to achieve a specific goal.
+
+Utility (Importance) of Planning Agent
+
+1. Decision Making
+Chooses the best action among available alternatives.
+
+2. Resource Optimization
+Reduces unnecessary actions, time, and cost.
+
+3. Adaptability: 
+If a plan fails or the environment changes, it can adapt to make new changes
+
+4. Decomposes Complex Problems:
+ It breaks down complex problems into sub-tasks.
+
+a Planning Agent a extension of a Goal-Based Agent
+use same diagram
+
+https://image3.slideserve.com/6228848/planning-agent-l.jpg
+
+8. (b) Explain Goal-Stack Planning with proper example. [(CO5)(Explain/LOCQ)]
+Definition
+
+Goal-Stack Planning (GSP) is a planning technique in which goals and sub-goals are stored in a stack.
+
+Goal-Stack Planning works backward from the goal to the initial state.
+
+How it works:
+
+It uses a Stack to keep track of goals and sub-goals (Last-In, First-Out).
+Start by pushing the main goal onto the stack.
+If the goal cannot be achieved directly, Goal-Stack Planning (GSP) divide goal into sub-goals.
+Push sub-goals onto the stack.
+Solve sub-goals one by one until the main goal is satisfied.
+If the goal is already satisfied by the current state, pop it out of the stack.
+If the goal is not satisfied, find an action that can solve the sub goal.
+Repeat until the stack is empty.
+
+        Goal
+          │
+          ▼
+      Goal Stack
+          │
+   ----------------
+   | Sub Goal 1 |
+   | Sub Goal 2 |
+   | Sub Goal 3 |
+   ----------------
+          │
+       Actions
+          │
+       Solution
+
+Example
+Goal Wear Shoes
+Before wearing shoes: Need Socks
+
+Stack:
+
+-----
+Wear Shoes
+Wear Socks
+-----
+
+then empty it by diagram LIFO
+
+9. 
+        
+(a) Explain Bayesian Belief Network with proper diagram.    
+
+Bastian network is a probabilistic Graphical model that represent a set of variables and their conditional dependencies via directed acyclic graph.
+
+ Bayesian Belief Network Components
+ Nodes
+ Edges
+ Conditional Probability Table
+
+Example
+
+Consider:
+Rain → Wet Grass
+Sprinkler → Wet Grass
+
+(b)  A doctor is called to see a sick child. The doctor has prior information that 90% 
+of sick children in that neighbourhood have the flu, while the other 10% are sick 
+with measles. A well-known symptom of measles is a rash. Supposing that the 
+probability of having a rash if one has measles is P (R | M) = 0.95. However, 
+occasionally children with flu also develop rash, and the probability of having a 
+rash if one has flu is P (R | F) = 0.08. Upon examining the child, the doctor finds a 
+rash. Evaluate the probability that the child has measles?      
+
+6 + 6 = 12
+
+prior information that 90% 
+of sick children in that neighbourhood have the flu, while the other 10% are sick 
+with measles. 
+
+Given Information:
+
+Prior probability of Flu
+P(M) = 0.10
+
+Prior probability of Measles
+P(F) = 0.90
+
+Probability of Rash given Measles
+P(R|M) = 0.95
+
+Probability of Rash given Flu
+P(R|F) = 0.08
+
+P(M|R) = ?
+
+P(M∣R)= P(R∣M)⋅P(M) / P(R)
+
+P(R)=P(R∣M)⋅P(M)+P(R∣F)⋅P(F)
+​
